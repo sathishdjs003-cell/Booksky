@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar{
+    background-color: #FE656A;
+    padding: 10px;
+}
+
+
+
+.book-container{
+    padding: 10px;
+    width: 25%;
+    background-color: black;
+    color: white;
+    margin: 20px;
+    border-radius: 10px;
+    margin-top: 36px;
+    margin-left: 40px;
+    display: inline-block;
+    vertical-align: top;
+    display: inline-block;
+}
+
+.cont-h1{
+    color: #FE656A;
+}
+
+.btn{
+    background-color: #FE656A;
+    color: black;
+    border: none;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.add-btn{
+    background-color: #FE656A;
+    color: black;
+    
+    border-radius: 100px;
+    font-size: 50px;
+    border: none;
+    padding-bottom: 10px;
+   padding-top: 10px;
+   padding-left: 20px;
+   padding-right: 20px;
+   margin: 20px;
+   position: fixed;
+   bottom: 30px;
+   right: 40px;
+   cursor: pointer;
+   
+}
+
+.popup-overlay{
+    background-color: black;
+    opacity: 0.8;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+
+}
+
+.popup-container{
+    background-color: #FE656A;
+    padding: 40px;
+    width: 40%;
+    position: absolute;
+    top: 35%;
+    left: 30%;
+    z-index: 2;
+    display: none;
+
+
+}
+
+.popup-container input{
+    background: transparent;
+    border: none;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border-bottom: solid black 2px;
+
+}
+
+.popup-container textarea{
+     background: transparent;
+    
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+    border: solid black 2px;
+}
+
+.popup-container input::placeholder{
+    color: black;
+}
+
+.popup-container textarea::placeholder{
+    color: black;
+}
+
+.popup-container button{
+    background-color: black;
+    color: white;
+    border: none;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.popup-container input:focus{
+    outline: none;
+}
+
+.popup-container textarea:focus{
+    outline: none;
+}
